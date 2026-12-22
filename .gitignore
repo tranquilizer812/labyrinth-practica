@@ -1,0 +1,6 @@
+obj/
+.vs/
+*.user
+*.suo
+evidence/test-save.json
+*.tmp

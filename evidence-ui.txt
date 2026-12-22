@@ -1,0 +1,8 @@
+PASS board_layout
+PASS keyboard_down
+PASS pause_keyboard
+PASS resume_and_wasd
+PASS hint_keyboard
+PASS minimum_size_layout
+PASS new_game_resets_hint
+TOTAL: 7 passed, 0 failed

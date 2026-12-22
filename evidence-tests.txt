@@ -1,0 +1,35 @@
+Runtime: 4.0.30319.42000; OS: Microsoft Windows NT 6.2.9200.0; 64 bit: True
+PASS connected_100_seeds_size_15
+PASS closed_borders_size_15
+PASS complete_100_games_size_15
+PASS connected_100_seeds_size_21
+PASS closed_borders_size_21
+PASS complete_100_games_size_21
+PASS connected_100_seeds_size_31
+PASS closed_borders_size_31
+PASS complete_100_games_size_31
+PASS seed_reproducibility
+PASS different_seed
+PASS wall_does_not_count_move
+PASS diagonal_rejected
+PASS pause_blocks_move
+PASS exit_requires_keys
+PASS key_collected
+PASS key_not_duplicated
+PASS hint_targets_remaining_key
+PASS save_round_trip
+PASS atomic_overwrite
+PASS malformed_save_rejected
+PASS unknown_version_rejected
+PASS wall_position_rejected
+PASS oversize_save_rejected
+PASS missing_save_rejected
+PASS invalid_size_rejected
+PASS victory_locks_movement
+PASS invalid_route_target
+PASS optimized_route_matches_baseline
+TOTAL: 29 passed, 0 failed
+BENCHMARK size=31 seed=42 iterations=3000 rounds=5 warmup=100
+BASELINE median_ms=96.475
+OPTIMIZED median_ms=37.766
+SPEEDUP=2.55
